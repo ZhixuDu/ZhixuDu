@@ -6,6 +6,7 @@ Homepage: https://zhixudu.github.io
 
 #### Papers
 
+- **Not All Loops Cost the Same: Phase-Dependent Depth for Serving Looped Transformers** (Under review). [Project page](https://zhixudu.github.io/projects/loopduet/) · [arXiv](https://arxiv.org/abs/2611.07211)
 - **What Does a Token Cost? A Mixture-of-Agents Measurement of Sufficient Per-Token Compute** (ICLR 2027). [Project page](https://zhixudu.github.io/projects/token-cost/) · [arXiv](https://arxiv.org/abs/2610.02491)
 - **SiDA: Sparsity-Inspired Data-Aware Serving for Efficient and Scalable Large Mixture-of-Experts Models** (MLSys 2024). [Project page](https://zhixudu.github.io/projects/sida-moe/) · [arXiv](https://arxiv.org/abs/2310.18859) · [Code](https://github.com/timlee0212/SiDA-MoE)
 - **Rethinking Normalization Methods in Federated Learning** (DistributedML @ CoNEXT 2022). [Project page](https://zhixudu.github.io/projects/fednorm/) · [arXiv](https://arxiv.org/abs/2210.03277) · [Code](https://github.com/ZhixuDu/FedNorm)
